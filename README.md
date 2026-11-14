@@ -35,4 +35,13 @@
 <p align="center"> ${\color{lightblue}Sa \space ibang \space salita: \space sana'y \space tapat \space ka}$ </p>
 <p align="center"> ${\color{lightblue}Sa \space ibang \space salita: \space mahal \space kita}$ </p>
 
-
+<div align="center">
+  <details>
+    <summary style="color: #b499f8; font-weight: bold; cursor: pointer;">
+      BYI
+    </summary>
+    <p style="color: #b499f8;">
+      Greetings Lovelies! I'm an OCXCC artist, cosplayer, writer, and animator! Your local 'Hardcore Venti Devotee.'
+    </p>
+  </details>
+</div>
