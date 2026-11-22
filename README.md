@@ -1,10 +1,9 @@
 # <p align="center"> ${\color{pink} Divine \space Windblume}$ </p>
 
 <p align="center">
-<img src="https://i.pinimg.com/736x/28/e9/a2/28e9a21111d80fc1bf8c002397b33660.jpg"width="600" />
+<img src="https://64.media.tumblr.com/afc6c1ab3d66e91e78609de735d635fb/88c8b4599486a45d-38/s540x810/07a87cb16286d81d728e0d06aa7d0a6b3ca16c3a.webp"width="400" />
 </p>
 
-<p align="center"> They're both canon, your honor. </p>
 <p align="center"> READ loversperpetuity FOR LADYHANAROU'S INFO and gracefulfreedom FOR VENROU/HAVEN. </
 
 # <p align="center"> ${\color{pink}“ \space Amidst \space moon-kissed \space petals, \space Lord \space Barbatos \space whispered \space to \space Her \space Grace, \space }$ </p>
@@ -34,3 +33,11 @@
 <p align="center"> ${\color{lightblue}Sambahin \space at \space mahalin}$ </p>
 <p align="center"> ${\color{lightblue}Sa \space ibang \space salita: \space sana'y \space tapat \space ka}$ </p>
 <p align="center"> ${\color{lightblue}Sa \space ibang \space salita: \space mahal \space kita}$ </p>
+
+# <p align="center"> ${\color{pink} Divine \space Windblume}$ </p>
+
+<p align="center">
+<img src="https://i.pinimg.com/736x/28/e9/a2/28e9a21111d80fc1bf8c002397b33660.jpg"width="600" />
+</p>
+
+<p align="center"> They're both canon, your honor. </p>
