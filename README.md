@@ -43,3 +43,8 @@
 </p>
 
 <p align="center"> They're both canon, your honor. </p>
+
+https://github.com/user-attachments/assets/12865012-f998-4ab5-884e-8ce8c27fbad1
+
+<p align="center"> I LOVE THIS VIDEO SO MUCH HELP... CREDITS TO YUMISHIRO 🥹 </p>
+
