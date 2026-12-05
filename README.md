@@ -1,9 +1,9 @@
 # <p align="center"> ${\color{pink} Divine \space Windblume}$ </p>
 
 <p align="center">
-<img src="https://64.media.tumblr.com/afc6c1ab3d66e91e78609de735d635fb/88c8b4599486a45d-38/s540x810/07a87cb16286d81d728e0d06aa7d0a6b3ca16c3a.webp"width="400" />
+<img src="https://64.media.tumblr.com/51314d2f8bdc789fb35067686e338ae6/75cc9023836320dd-7e/s2048x3072/d1700031a16ee9c6cd28131e9ca9403642e15f2d.pnj"width="400" />
 </p>
-<p align="center"> <a href="https://www.tiktok.com/@xcymnom?_r=1&_t=ZS-9BadoetNZqu" target="_blank">xcymnom</a>
+<p align="center"> <a href="https://www.facebook.com/share/1FkjmAVDgh/" target="_blank">Pi Kou</a>
  </p>
 
 <p align="center"> READ loversperpetuity FOR LADYHANAROU'S INFO and gracefulfreedom FOR VENROU/HAVEN. </p>
