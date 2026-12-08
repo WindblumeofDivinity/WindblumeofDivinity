@@ -8,6 +8,7 @@
 
 <p align="center"> READ loversperpetuity FOR LADYHANAROU'S INFO and gracefulfreedom FOR VENROU/HAVEN. </p>
 <p align="center"> MistyEmberDew is for Kinich x itzli (my OC) </p>
+<p align="center"> VenomFrost is for Lohen x Zero (PERSONA) </p>
 
 # <p align="center"> ${\color{pink}“ \space Amidst \space moon-kissed \space petals, \space Lord \space Barbatos \space whispered \space to \space Her \space Grace, \space }$ </p>
 <p align="center"> ${\color{pink}‘In \space the \space dance \space of \space constellations, \space my \space heart \space finds \space its \space orbit \space around \space you.’ \space ”}$ </p>
