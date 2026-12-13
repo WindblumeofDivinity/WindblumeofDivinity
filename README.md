@@ -9,9 +9,14 @@ https://github.com/user-attachments/assets/5d9f5821-24ce-4376-a8bb-a3e495af07a2
 # <p align="center"> ${\color{pink}“ \space Amidst \space moon-kissed \space petals, \space Lord \space Barbatos \space whispered \space to \space Her \space Grace, \space }$ </p>
 <p align="center"> ${\color{pink}‘In \space the \space dance \space of \space constellations, \space my \space heart \space finds \space its \space orbit \space around \space you.’ \space ”}$ </p>
 
-<img width="212" height="216" alt="pony-town-🌺 - Her Divinity!-dance-sit-blinking-padded-toy365-4x" src="https://github.com/user-attachments/assets/259e7460-83d3-4f8e-897a-a8e8d4eb8f71" />
-<img width="224" height="212" alt="pony-town-I need more VenRou arts grgrr-boop-lie-blinking-padded-toy488-4x" src="https://github.com/user-attachments/assets/a030f8c1-27c6-44da-8c95-eda088bd9a04" />
-<img width="184" height="224" alt="pony-town-I DESPISE the DivineProsperity-sit-blinking-padded-toy477-4x" src="https://github.com/user-attachments/assets/f21be478-a936-4dc0-8fd3-c62194e6101b" />
+<p align="center">
+ <img width="212" height="216" alt="pony-town-🌺 - Her Divinity!-dance-sit-blinking-padded-toy365-4x" src="https://github.com/user-attachments/assets/259e7460-83d3-4f8e-897a-a8e8d4eb8f71" /> <img width="196" height="260" alt="pony-town-I need more VenRou arts grgrr-sit-hearts-blinking-padded-toy488-4x" src="https://github.com/user-attachments/assets/0b392dc5-a1ec-4c21-8d06-c61d648176e2" /> </p>
+
+ <p align="center">
+  <img width="200" height="252" alt="pony-town-drooling for Kinich-sit-blinking-padded-toy282-4x" src="https://github.com/user-attachments/assets/5f91efd1-2f0e-4a5b-af39-376d8a607a03" /> <img width="200" height="192" alt="pony-town-KINZLI SUPREMACYYYY-lie-blinking-padded-4x" src="https://github.com/user-attachments/assets/7973a85d-f61e-4f05-b238-41650f3eac41" /> </p>
+  
+<p align="center">
+ <img width="212" height="196" alt="pony-town-Lohen 🫪😝🫶-lie-blinking-padded-toy440-4x" src="https://github.com/user-attachments/assets/97bfc6b2-2064-4c78-9c99-3979d2dcbbe8" /> <img width="196" height="196" alt="pony-town-Persona-dance-lie-2-blinking-padded-4x" src="https://github.com/user-attachments/assets/7bf5b33d-e38c-4de6-8cb3-d215a67aa7b0" /> </p>
 
 <p align="center"> ${\color{purple} Celine \space Dion \space - \space Ashes }$ </p>
 <p align="center"> ${\color{purple}1:35 ———◉———————— 3:19}$ </p>
