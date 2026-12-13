@@ -9,8 +9,8 @@ https://github.com/user-attachments/assets/5d9f5821-24ce-4376-a8bb-a3e495af07a2
 # <p align="center"> ${\color{pink}“ \space Amidst \space moon-kissed \space petals, \space Lord \space Barbatos \space whispered \space to \space Her \space Grace, \space }$ </p>
 <p align="center"> ${\color{pink}‘In \space the \space dance \space of \space constellations, \space my \space heart \space finds \space its \space orbit \space around \space you.’ \space ”}$ </p>
 
-  ![pony-town-Please--just one kiss, ur grce-boop-blinking-fixed-padded-4x](https://github.com/OurDivineLove/OurDivineLove/assets/153145826/c07e7ece-e27b-4175-b58d-709f78192c1e
-) ![pony-town-Please what, barbatos_-boop-blinking-fixed-padded-4x](https://github.com/OurDivineLove/OurDivineLove/assets/153145826/fe69b1cb-729a-4590-9a2b-fcb9dce29c23)
+<img width="212" height="216" alt="pony-town-🌺 - Her Divinity!-dance-sit-blinking-padded-toy365-4x" src="https://github.com/user-attachments/assets/259e7460-83d3-4f8e-897a-a8e8d4eb8f71" />
+<img width="224" height="212" alt="pony-town-I need more VenRou arts grgrr-boop-lie-blinking-padded-toy488-4x" src="https://github.com/user-attachments/assets/a030f8c1-27c6-44da-8c95-eda088bd9a04" />
 
 <p align="center"> ${\color{purple} Celine \space Dion \space - \space Ashes }$ </p>
 <p align="center"> ${\color{purple}1:35 ———◉———————— 3:19}$ </p>
