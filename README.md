@@ -1,10 +1,6 @@
 # <p align="center"> ${\color{pink} Divine \space Windblume}$ </p>
 
-<p align="center">
-<img src="https://64.media.tumblr.com/51314d2f8bdc789fb35067686e338ae6/75cc9023836320dd-7e/s2048x3072/d1700031a16ee9c6cd28131e9ca9403642e15f2d.pnj"width="400" />
-</p>
-<p align="center"> <a href="https://www.facebook.com/share/1FkjmAVDgh/" target="_blank">Pi Kou</a>
- </p>
+https://github.com/user-attachments/assets/5d9f5821-24ce-4376-a8bb-a3e495af07a2
 
 <p align="center"> READ loversperpetuity FOR LADYHANAROU'S INFO and gracefulfreedom FOR VENROU/HAVEN. </p>
 <p align="center"> MistyEmberDew is for Kinich x itzli (my OC) </p>
@@ -38,11 +34,10 @@
 <p align="center"> ${\color{lightblue}Sa \space ibang \space salita: \space sana'y \space tapat \space ka}$ </p>
 <p align="center"> ${\color{lightblue}Sa \space ibang \space salita: \space mahal \space kita}$ </p>
 
-# <p align="center"> ${\color{pink} Divine \space Windblume}$ </p>
-
 <p align="center">
-<img src="https://i.pinimg.com/736x/28/e9/a2/28e9a21111d80fc1bf8c002397b33660.jpg"width="600" />
+<img src="https://64.media.tumblr.com/51314d2f8bdc789fb35067686e338ae6/75cc9023836320dd-7e/s2048x3072/d1700031a16ee9c6cd28131e9ca9403642e15f2d.pnj"width="400" />
 </p>
-
+<p align="center"> <a href="https://www.facebook.com/share/1FkjmAVDgh/" target="_blank">Pi Kou</a>
+ </p>
 <p align="center"> They're both canon, your honor. </p>
 
