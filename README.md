@@ -1,6 +1,6 @@
 # <p align="center"> ${\color{pink} Divine \space Windblume}$ </p>
 
-<p align="center"> ${\color{purple}♡ \space Blooming-Crowned \space Valkyrie \space of \space Divinity \space ♡}$ </p>
+<p align="center"> ${\color{purple}♡ \space Graceful \space Blooming-Crowned \space Martial \space Saint \space of \space Divinity \space ♡}$ </p>
 <p align="center"> ${\color{lightblue}Her \space Divinity \space !! }$ </p>
 
 <div align="center">
