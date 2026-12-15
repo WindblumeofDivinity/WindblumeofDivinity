@@ -67,7 +67,7 @@
 <img src="https://64.media.tumblr.com/84e07a254e2a3161a51ad384921796a8/0bfd33f13a3d16a2-69/s540x810/24e518d3c3054f634c44d8c80e9c1f7da2d92e8f.pnj"width="350" />
 </p>
  <p align="center">
-   <img width="200" height="200" alt="pony-town-Catch me if you can, Barbatos--dance-4-blinking-padded-toy476-4x" src="https://github.com/user-attachments/assets/457ad65a-7b38-41b8-aba7-4bb4553fe8cc"width="100" /> <img width="240" height="244" alt="pony-town-Divine Love&#39;s Ballad-dance-4-blinking-padded-toy479-4x (1)" src="https://github.com/user-attachments/assets/72268f37-8afc-48ad-b5d4-c61891c066e2"width="100" />
+   <img width="175" height="175" alt="pony-town-Catch me if you can, Barbatos--dance-4-blinking-padded-toy476-4x" src="https://github.com/user-attachments/assets/457ad65a-7b38-41b8-aba7-4bb4553fe8cc"width="100" /> <img width="240" height="244" alt="pony-town-Divine Love&#39;s Ballad-dance-4-blinking-padded-toy479-4x (1)" src="https://github.com/user-attachments/assets/72268f37-8afc-48ad-b5d4-c61891c066e2"width="100" />
  </p>
 
 <p align="center"> They're both canon, your honor. </p>
