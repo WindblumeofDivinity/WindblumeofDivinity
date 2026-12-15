@@ -1,10 +1,26 @@
 # <p align="center"> ${\color{pink} Divine \space Windblume}$ </p>
 
-https://github.com/user-attachments/assets/5d9f5821-24ce-4376-a8bb-a3e495af07a2
+<div align="center">
+  <a href="[https://example.com](https://fluffle.cc/GracefulFreedomURL)">
+    <img src="https://64.media.tumblr.com/51314d2f8bdc789fb35067686e338ae6/75cc9023836320dd-7e/s540x810/4eda6f5bf17cf53b7f77bf5dc87271040dc76174.pnj"alt="PI KOU ART"width="300>"</a></h2>
+</div>
 
-<p align="center"> READ loversperpetuity FOR LADYHANAROU'S INFO and gracefulfreedom FOR VENROU/HAVEN. </p>
-<p align="center"> MistyEmberDew is for Kinich x itzli (my OC) </p>
-<p align="center"> VenomFrost is for Lohen x Zero (PERSONA) </p>
+<p align="center"> <a href="https://fluffle.cc/loversperpetuityurl" target="_blank">Lady HanaRou</a>
+  <a href="https://fluffle.cc/GracefulFreedomURL" target="_blank">VenRou</a> <a href="https://fluffle.cc/8divinewindborne" target="_blank">8DivineWindbornes</a>
+ </p>
+ <p align="center"> <a href="https://www.tiktok.com/@herdivinityyy?is_from_webapp=1&sender_device=pc" target="_blank">TikTok</a>
+  <a href="https://herdivinity.straw.page" target="_blank">Strawpage</a> <a href="https://www.wattpad.com/story/417312096-lovers%27-perpetuity-our-divine-love" target="_blank">Wattpad</a>
+ </p>
+
+ <div align="center">
+  <a href="[https://example.com](https://fluffle.cc/GracefulFreedomURL)">
+    <img src="https://64.media.tumblr.com/98930b5a90fba339a0745de2aff6acd4/190133527f2cae57-fc/s500x750/6708ea5defcba87015141eb536f03c538afca6c5.pnj"alt="Yumi'sladyhanachibi"width="300>"</a></h2>
+</div>
+
+<p align="center"> Other OCs </p>
+<p align="center"> <a href="https://fluffle.cc/mistyemberdew" target="_blank">Kinzli</a>
+  <a href="https://fluffle.cc/venomfrosturl" target="_blank">Jirohen</a>
+ </p>
 
 # <p align="center"> ${\color{pink}“ \space Amidst \space moon-kissed \space petals, \space Lord \space Barbatos \space whispered \space to \space Her \space Grace, \space }$ </p>
 <p align="center"> ${\color{pink}‘In \space the \space dance \space of \space constellations, \space my \space heart \space finds \space its \space orbit \space around \space you.’ \space ”}$ </p>
