@@ -1,6 +1,6 @@
 # <p align="center"> ${\color{pink} Divine \space Windblume}$ </p>
 
-<p align="center">![Visitors](https://visitorbadge.io)
+<p align="center"> ![Visitors](https://api.visitorbadge.io/api/visitors?path=WindblumeofDivinity&label=A%20Mother's%20Everlasting%20Blessing&labelColor=%23ffc4e2&countColor=%23c3d9ff)
 </p>
 
 
