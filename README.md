@@ -2,7 +2,7 @@
 
 <div align="center">
   <a href="[https://example.com](https://fluffle.cc/GracefulFreedomURL)">
-    <img src="https://64.media.tumblr.com/51314d2f8bdc789fb35067686e338ae6/75cc9023836320dd-7e/s540x810/4eda6f5bf17cf53b7f77bf5dc87271040dc76174.pnj"alt="PI KOU ART"width="300>"</a></h2>
+    <img src="https://64.media.tumblr.com/51314d2f8bdc789fb35067686e338ae6/75cc9023836320dd-7e/s540x810/4eda6f5bf17cf53b7f77bf5dc87271040dc76174.pnj"alt="PI KOU ART"width="350>"</a></h2>
 </div>
 
 <p align="center"> <a href="https://fluffle.cc/loversperpetuityurl" target="_blank">Lady HanaRou</a>
@@ -57,9 +57,7 @@
 <p align="center"> ${\color{lightblue}Sa \space ibang \space salita: \space mahal \space kita}$ </p>
 
 <p align="center">
-<img src="https://64.media.tumblr.com/51314d2f8bdc789fb35067686e338ae6/75cc9023836320dd-7e/s2048x3072/d1700031a16ee9c6cd28131e9ca9403642e15f2d.pnj"width="400" />
+<img src="https://64.media.tumblr.com/84e07a254e2a3161a51ad384921796a8/0bfd33f13a3d16a2-69/s540x810/24e518d3c3054f634c44d8c80e9c1f7da2d92e8f.pnj"width="350" />
 </p>
-<p align="center"> <a href="https://www.facebook.com/share/1FkjmAVDgh/" target="_blank">Pi Kou</a>
- </p>
 <p align="center"> They're both canon, your honor. </p>
 
