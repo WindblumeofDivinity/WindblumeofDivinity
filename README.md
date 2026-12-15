@@ -33,13 +33,13 @@
 <p align="center"> ${\color{pink}‘In \space the \space dance \space of \space constellations, \space my \space heart \space finds \space its \space orbit \space around \space you.’ \space ”}$ </p>
 
 <p align="center">
- <img width="212" height="216" alt="pony-town-🌺 - Her Divinity!-dance-sit-blinking-padded-toy365-4x" src="https://github.com/user-attachments/assets/259e7460-83d3-4f8e-897a-a8e8d4eb8f71" /> <img width="196" height="260" alt="pony-town-I need more VenRou arts grgrr-sit-hearts-blinking-padded-toy488-4x" src="https://github.com/user-attachments/assets/0b392dc5-a1ec-4c21-8d06-c61d648176e2" /> </p>
+ <img width="175" height="175" alt="pony-town-🌺 - Her Divinity!-dance-sit-blinking-padded-toy365-4x" src="https://github.com/user-attachments/assets/259e7460-83d3-4f8e-897a-a8e8d4eb8f71" /> <img width="175" height="175" alt="pony-town-I need more VenRou arts grgrr-sit-hearts-blinking-padded-toy488-4x" src="https://github.com/user-attachments/assets/0b392dc5-a1ec-4c21-8d06-c61d648176e2" /> </p>
 
  <p align="center">
-  <img width="200" height="252" alt="pony-town-drooling for Kinich-sit-blinking-padded-toy282-4x" src="https://github.com/user-attachments/assets/5f91efd1-2f0e-4a5b-af39-376d8a607a03" /> <img width="200" height="192" alt="pony-town-KINZLI SUPREMACYYYY-lie-blinking-padded-4x" src="https://github.com/user-attachments/assets/7973a85d-f61e-4f05-b238-41650f3eac41" /> </p>
+  <img width="175" height="175" alt="pony-town-drooling for Kinich-sit-blinking-padded-toy282-4x" src="https://github.com/user-attachments/assets/5f91efd1-2f0e-4a5b-af39-376d8a607a03" /> <img width="175" height="175" alt="pony-town-KINZLI SUPREMACYYYY-lie-blinking-padded-4x" src="https://github.com/user-attachments/assets/7973a85d-f61e-4f05-b238-41650f3eac41" /> </p>
   
 <p align="center">
- <img width="212" height="196" alt="pony-town-Lohen 🫪😝🫶-lie-blinking-padded-toy440-4x" src="https://github.com/user-attachments/assets/97bfc6b2-2064-4c78-9c99-3979d2dcbbe8" /> <img width="196" height="196" alt="pony-town-Persona-dance-lie-2-blinking-padded-4x" src="https://github.com/user-attachments/assets/7bf5b33d-e38c-4de6-8cb3-d215a67aa7b0" /> </p>
+ <img width="175" height="175" alt="pony-town-Lohen 🫪😝🫶-lie-blinking-padded-toy440-4x" src="https://github.com/user-attachments/assets/97bfc6b2-2064-4c78-9c99-3979d2dcbbe8" /> <img width="175" height="175" alt="pony-town-Persona-dance-lie-2-blinking-padded-4x" src="https://github.com/user-attachments/assets/7bf5b33d-e38c-4de6-8cb3-d215a67aa7b0" /> </p>
 
 <p align="center"> ${\color{purple} Celine \space Dion \space - \space Ashes }$ </p>
 <p align="center"> ${\color{purple}1:35 ———◉———————— 3:19}$ </p>
@@ -67,7 +67,7 @@
 <img src="https://64.media.tumblr.com/84e07a254e2a3161a51ad384921796a8/0bfd33f13a3d16a2-69/s540x810/24e518d3c3054f634c44d8c80e9c1f7da2d92e8f.pnj"width="350" />
 </p>
  <p align="center">
-   <img width="175" height="175" alt="pony-town-Catch me if you can, Barbatos--dance-4-blinking-padded-toy476-4x" src="https://github.com/user-attachments/assets/457ad65a-7b38-41b8-aba7-4bb4553fe8cc"width="100" /> <img width="240" height="244" alt="pony-town-Divine Love&#39;s Ballad-dance-4-blinking-padded-toy479-4x (1)" src="https://github.com/user-attachments/assets/72268f37-8afc-48ad-b5d4-c61891c066e2"width="100" />
+   <img width="175" height="175" alt="pony-town-Catch me if you can, Barbatos--dance-4-blinking-padded-toy476-4x" src="https://github.com/user-attachments/assets/457ad65a-7b38-41b8-aba7-4bb4553fe8cc"width="100" /> <img width="175" height="175" alt="pony-town-Divine Love&#39;s Ballad-dance-4-blinking-padded-toy479-4x (1)" src="https://github.com/user-attachments/assets/72268f37-8afc-48ad-b5d4-c61891c066e2"width="100" />
  </p>
 
 <p align="center"> They're both canon, your honor. </p>
