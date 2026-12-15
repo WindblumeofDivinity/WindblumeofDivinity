@@ -1,6 +1,7 @@
 # <p align="center"> ${\color{pink} Divine \space Windblume}$ </p>
 
-<p align="center"> ${\color{pink}♡ Blooming-Crowned Valkyrie of Divinity ♡}$ </p>
+<p align="center"> ${\color{purple}♡ \space Blooming-Crowned \space Valkyrie \space of \space Divinity \space ♡}$ </p>
+<p align="center"> ${\color{lightblue}Her \space Divinity \space !! }$ </p>
 
 <div align="center">
   <a href="[https://example.com](https://fluffle.cc/GracefulFreedomURL)">
