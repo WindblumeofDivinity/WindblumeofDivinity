@@ -16,13 +16,13 @@
  <p align="center"> <a href="https://www.tiktok.com/@herdivinityyy?is_from_webapp=1&sender_device=pc" target="_blank">TikTok</a>
   <a href="https://herdivinity.straw.page" target="_blank">Strawpage</a> <a href="https://www.wattpad.com/story/417312096-lovers%27-perpetuity-our-divine-love" target="_blank">Wattpad</a>
  </p>
-
- <p align="center"> ${\color{pink} Do \space you \space think \space we'll \space be \space in \space love?}$ </p>
-
+ 
  <div align="center">
   <a href="[https://example.com](https://fluffle.cc/GracefulFreedomURL)">
     <img src="https://64.media.tumblr.com/98930b5a90fba339a0745de2aff6acd4/190133527f2cae57-fc/s500x750/6708ea5defcba87015141eb536f03c538afca6c5.pnj"alt="Yumi'sladyhanachibi"width="300>"</a></h2>
 </div>
+
+<p align="center"> ${\color{pink} Do \space you \space think \space we'll \space be \space in \space love?}$ </p>
 
 <p align="center"> Other OCs </p>
 <p align="center"> <a href="https://fluffle.cc/mistyemberdew" target="_blank">Kinzli</a>
