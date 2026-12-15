@@ -8,7 +8,7 @@
     <img src="https://64.media.tumblr.com/51314d2f8bdc789fb35067686e338ae6/75cc9023836320dd-7e/s540x810/4eda6f5bf17cf53b7f77bf5dc87271040dc76174.pnj"alt="PI KOU ART"width="350>"</a></h2>
 </div>
 
-<p align="center"> ${\color{purple}Do \space you \space think \space we'll \space in \space love \space forever? }$ </p>
+<p align="center"> ${\color{purple}Do \space you \space think \space we'll \space be \space in \space love \space forever? }$ </p>
 
 <p align="center"> <a href="https://fluffle.cc/loversperpetuityurl" target="_blank">Lady HanaRou</a>
   <a href="https://fluffle.cc/GracefulFreedomURL" target="_blank">VenRou</a> <a href="https://fluffle.cc/8divinewindborne" target="_blank">8DivineWindbornes</a>
