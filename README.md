@@ -1,5 +1,7 @@
 # <p align="center"> ${\color{pink} Divine \space Windblume}$ </p>
 
+<p align="center"> ${\color{pink}♡ Blooming-Crowned Valkyrie of Divinity ♡}$ </p>
+
 <div align="center">
   <a href="[https://example.com](https://fluffle.cc/GracefulFreedomURL)">
     <img src="https://64.media.tumblr.com/51314d2f8bdc789fb35067686e338ae6/75cc9023836320dd-7e/s540x810/4eda6f5bf17cf53b7f77bf5dc87271040dc76174.pnj"alt="PI KOU ART"width="350>"</a></h2>
