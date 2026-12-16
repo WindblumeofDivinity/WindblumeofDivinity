@@ -2,6 +2,24 @@
 # <p align="center"> <a href="https://visitorbadge.io/status?path=https%3A%2F%2Fgithub.com%2FWindblumeofDivinity"><img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2FWindblumeofDivinity&label=A%20Mother's%20Everlasting%20Blessings&labelColor=%23ffc5e3&countColor=%23c3d9ff" /></a>
 </p>
 
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" width="100">
+        <a href="https://open.spotify.com/track/3cm2v6gfWuixcHL2A6wvGl?si=I-33aPW0R-CucpxFD81chA">
+          <img src="https://i.ytimg.com/vi/ruvzTOPzDNw/hq720.jpg?sqp=-oaymwFFCNAFEJQDSFryq4qpAzcIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB8AEB-AH-CYAC0AWKAgwIABABGFQgYShlMA-4AvMY&rs=AOn4CLCLIYWbatDmtWCzwbpjuFA2K2oT0A./assets/cover.jpg" width="300" height="260" alt="Laufey - Forget-Me-Not" />
+        </a>
+      </td>
+      <td align="left" width="240">
+        <a href="https://open.spotify.com/track/5Hb5xUOOjwRf4rATXPtPWZ">
+          <b>Laufey - Forget-me-not</b>
+        </a>
+        <br />
+        <sub>Love you forever don't let go of me. I'll die if I wither in your memory.</sub>
+      </td>
+    </tr>
+  </table>
+</div>
 
 
 <p align="center"> ${\color{purple}♡ \space Graceful \space Blooming-Crowned \space Martial \space Saint \space of \space Divinity \space ♡}$ </p>
