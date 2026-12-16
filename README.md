@@ -1,7 +1,16 @@
-# <p align="center"> ${\color{pink} Divine \space Windblume}$ </p>
 
-<p align="center"> <a href="https://visitorbadge.io/status?path=https%3A%2F%2Fgithub.com%2FWindblumeofDivinity"><img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2FWindblumeofDivinity&label=A%20Mother's%20Everlasting%20Blessings&labelColor=%23ffc5e3&countColor=%23c3d9ff" /></a>
+# <p align="center"> <a href="https://visitorbadge.io/status?path=https%3A%2F%2Fgithub.com%2FWindblumeofDivinity"><img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2FWindblumeofDivinity&label=A%20Mother's%20Everlasting%20Blessings&labelColor=%23ffc5e3&countColor=%23c3d9ff" /></a>
 </p>
+
+<iframe style="border-radius:12px" 
+  src="https://open.spotify.com/track/3cm2v6gfWuixcHL2A6wvGl?si=I-33aPW0R-CucpxFD81chA" 
+  width="100%" 
+  height="152" 
+  frameBorder="0" 
+  allowfullscreen="" 
+  allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" 
+  loading="lazy">
+</iframe>
 
 
 <p align="center"> ${\color{purple}♡ \space Graceful \space Blooming-Crowned \space Martial \space Saint \space of \space Divinity \space ♡}$ </p>
