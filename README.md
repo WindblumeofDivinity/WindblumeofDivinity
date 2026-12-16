@@ -4,7 +4,6 @@
 
 
 
-
 <p align="center"> ${\color{purple}♡ \space Graceful \space Blooming-Crowned \space Martial \space Saint \space of \space Divinity \space ♡}$ </p>
 <p align="center"> ${\color{lightblue}Never \space was \space there \space ever \space a \space Goddess \space so \space pretty. }$ </p>
 
